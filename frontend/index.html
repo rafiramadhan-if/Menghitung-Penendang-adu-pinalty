@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Titik Penalti — Simulator adu penalti</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="assets/images/logo.svg" />
+    <script defer src="vendor/chart.js"></script>
+    <script defer src="js/engine.js"></script>
+    <script defer src="js/ui.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a href="#simulasi" class="brand"
+          ><img src="assets/images/logo.svg" alt="" />TITIK PENALTI</a
+        >
+        <nav>
+          <a href="#simulasi">Simulasi</a><a href="#analisis">Analisis</a
+          ><a href="#metode">Metodologi</a>
+        </nav>
+        <button class="source" id="source">
+          <i data-icon="database"></i> Dataset FIFA 23
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="simulasi">
+        <div class="hero">
+          <div class="kicker"><b></b> ANALISIS KOMPLEKSITAS ALGORITMA</div>
+          <h1>SIMULATOR <em>ADU PENALTI</em></h1>
+          <p>
+            Hitung kemungkinan urutan penendang dan bandingkan<br
+              class="wide"
+            />
+            performa faktorial iteratif dan rekursif.
+          </p>
+        </div>
+        <div class="split">
+          <form class="card" id="settings" novalidate>
+            <div class="heading">
+              <h2><i data-icon="controls"></i> Pengaturan</h2>
+              <button type="button" class="quiet" id="resetForm">
+                <i data-icon="reset"></i>Reset
+              </button>
+            </div>
+            <label for="club">Klub</label>
+            <div class="picker">
+              <span id="badge"></span
+              ><select id="club"></select
+              ><i data-icon="down"></i>
+            </div>
+            <div class="line amount">
+              <label for="count">Jumlah penendang (n)</label>
+              <div class="stepper">
+                <button type="button" id="minus" aria-label="Kurangi pemain">
+                  −</button
+                ><input
+                  id="count"
+                  inputmode="numeric"
+                  value="5"
+                  maxlength="3"
+                  autocomplete="off"
+                /><button type="button" id="plus" aria-label="Tambah pemain">
+                  +
+                </button>
+              </div>
+            </div>
+            <input
+              type="range"
+              min="1"
+              max="10"
+              value="5"
+              id="slider"
+              aria-label="Jumlah pemain"
+            />
+            <div class="line limits">
+              <span>1 pemain</span><span id="maximum"></span>
+            </div>
+            <div class="field">Metode algoritma</div>
+            <div class="choices">
+              <label
+                ><input type="radio" name="method" value="iterative" /><span
+                  >Iteratif</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="method" value="recursive" /><span
+                  >Rekursif</span
+                ></label
+              >
+              <label
+                ><input type="radio" name="method" value="both" checked /><span
+                  >Keduanya</span
+                ></label
+              >
+            </div>
+            <p class="err" role="alert" id="error"></p>
+            <button class="primary" id="run" disabled>
+              <i data-icon="play"></i>Jalankan simulasi
+            </button>
+          </form>
+          <section class="card output" aria-live="polite">
+            <div class="heading">
+              <h2><i data-icon="target"></i> Hasil simulasi</h2>
+              <span id="match"></span>
+            </div>
+            <div id="result"></div>
+          </section>
+        </div>
+      </section>
+      <section class="card analysis" id="analisis">
+        <div class="heading">
+          <h2><i data-icon="graph"></i> Perbandingan waktu eksekusi</h2>
+          <button id="retry" class="source">
+            <i data-icon="reset"></i>Uji ulang
+          </button>
+        </div>
+        <div class="line toolbar">
+          <div class="switch">
+            <button id="plotBtn" aria-pressed="true">Grafik</button
+            ><button id="tableBtn" aria-pressed="false">Tabel</button>
+          </div>
+          <div class="legend"><span>Iteratif</span><span>Rekursif</span></div>
+        </div>
+        <p id="benchStatus" role="status"></p>
+        <div id="plot">
+          <canvas
+            id="chart"
+            aria-label="Grafik durasi per pemanggilan fungsi dalam milidetik"
+            role="img"
+          ></canvas>
+        </div>
+        <div id="grid" hidden class="scroll"></div>
+        <p class="notes" id="measurement"></p>
+      </section>
+      <section class="card" id="metode">
+        <h2><i data-icon="book"></i> Metodologi</h2>
+        <p class="official">
+          Menghitung banyaknya kemungkinan urutan penendang pada adu penalti
+          dari sejumlah kecil pemain, dengan skala jumlah pemain bersumber dari
+          FIFA/Football Players Stats Dataset.
+        </p>
+        <details open>
+          <summary>Mengapa menggunakan faktorial?</summary>
+          <p>
+            Setiap pemain menendang satu kali dan urutannya penting. Untuk lima
+            penendang, tersedia lima pilihan di posisi pertama, empat di posisi
+            kedua, lalu tiga, dua dan satu. Hasilnya 5! = 120 susunan.
+            Menghitung n! hanya memerlukan n − 1 perkalian tanpa menyusun
+            seluruh daftar. Model ini mengasumsikan semua giliran terlaksana.
+          </p>
+        </details>
+        <details>
+          <summary>Iteratif dan rekursif · O(n)</summary>
+          <p>
+            <strong>Iteratif.</strong> Mulai dari 1, lalu kalikan hasil dengan
+            setiap bilangan dari 2 sampai n. Cara ini menyimpan satu hasil
+            sementara sehingga ruang tambahannya O(1).
+          </p>
+          <p>
+            <strong>Rekursif.</strong> Setiap kali satu posisi terisi, tersisa
+            persoalan yang sama untuk n − 1 pemain. Fungsi menghitung F(n) = n ×
+            F(n − 1) hingga F(1) = 1. Tumpukan pemanggilan memerlukan ruang
+            O(n).
+          </p>
+          <p>
+            Untuk n yang sama, pergantian pemain tidak mengubah jumlah langkah.
+            Waktu terbaik, rata-rata, dan terburuk keduanya Θ(n) dengan asumsi
+            biaya perkalian tetap. Rekurensi T(n) = T(n − 1) + c menghasilkan
+            T(1) + (n − 1)c. Perbedaan biaya pemanggilan dan perulangan dapat
+            memengaruhi durasi aktual.
+          </p>
+        </details>
+        <details>
+          <summary>Bagaimana waktu diukur?</summary>
+          <p id="procedure"></p>
+          <p>
+            Pembacaan data, komunikasi HTTP, perhitungan jumlah langkah, dan
+            penggambaran grafik berada di luar interval pengukuran. Waktu
+            mencakup biaya perulangan pengujian. Rentang n kecil membuat hasil
+            sensitif terhadap beban perangkat. Gunakan hasil dari lingkungan
+            yang sama untuk perbandingan.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="wrap">
+      Titik Penalti <span>Analisis Kompleksitas Algoritma · Topik 87</span>
+    </footer>
+    <dialog id="dataset">
+      <div class="heading">
+        <h2>Dataset FIFA 23</h2>
+        <button class="quiet" id="close" aria-label="Tutup">✕</button>
+      </div>
+      <p id="info"></p>
+      <p>
+        Kelompok simulasi mencakup pemain inti nonkiper dalam satu klub.
+        Cadangan, pemain di luar skuad, kiper, dan entri edisi lama dikeluarkan.
+        ID pemain membedakan nama yang sama.
+      </p>
+      <p>
+        Kandidat diurutkan berdasarkan <i>Overall</i> tertinggi, lalu ID
+        terkecil. Simulasi mengambil n pemain pertama. Nomor pada kaus adalah
+        nomor punggung.
+      </p>
+      <div id="roster" class="scroll"></div>
+      <p>
+        <a
+          target="_blank"
+          rel="noopener"
+          href="https://www.kaggle.com/datasets/bryanb/fifa-player-stats-database"
+          >FIFA/Football Players Stats Dataset · Kaggle</a
+        >
+      </p>
+      <small>BryanB · Versi 35 · FIFA23_official_data.csv</small>
+    </dialog>
+  </body>
+</html>

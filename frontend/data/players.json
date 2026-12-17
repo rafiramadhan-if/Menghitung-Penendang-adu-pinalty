@@ -1,0 +1,680 @@
+{
+  "rows": 17660,
+  "clubs": {
+    "Paris Saint-Germain": {
+      "total": 39,
+      "players": [
+        {
+          "id": 158023,
+          "name": "L. Messi",
+          "number": 30,
+          "rating": 91,
+          "position": "RW"
+        },
+        {
+          "id": 231747,
+          "name": "K. Mbappé",
+          "number": 7,
+          "rating": 91,
+          "position": "ST"
+        },
+        {
+          "id": 190871,
+          "name": "Neymar Jr",
+          "number": 10,
+          "rating": 89,
+          "position": "LW"
+        },
+        {
+          "id": 207865,
+          "name": "Marquinhos",
+          "number": 5,
+          "rating": 88,
+          "position": "CB"
+        },
+        {
+          "id": 199556,
+          "name": "M. Verratti",
+          "number": 6,
+          "rating": 87,
+          "position": "RCM"
+        },
+        {
+          "id": 155862,
+          "name": "Sergio Ramos",
+          "number": 4,
+          "rating": 84,
+          "position": "RCB"
+        },
+        {
+          "id": 235212,
+          "name": "A. Hakimi",
+          "number": 2,
+          "rating": 84,
+          "position": "RWB"
+        },
+        {
+          "id": 225850,
+          "name": "P. Kimpembe",
+          "number": 3,
+          "rating": 83,
+          "position": "LCB"
+        },
+        {
+          "id": 252145,
+          "name": "Nuno Mendes",
+          "number": 25,
+          "rating": 80,
+          "position": "LWB"
+        },
+        {
+          "id": 255253,
+          "name": "Vitinha",
+          "number": 17,
+          "rating": 79,
+          "position": "LCM"
+        }
+      ]
+    },
+    "Manchester City": {
+      "total": 34,
+      "players": [
+        {
+          "id": 192985,
+          "name": "K. De Bruyne",
+          "number": 17,
+          "rating": 91,
+          "position": "RCM"
+        },
+        {
+          "id": 210514,
+          "name": "João Cancelo",
+          "number": 7,
+          "rating": 88,
+          "position": "LB"
+        },
+        {
+          "id": 218667,
+          "name": "Bernardo Silva",
+          "number": 20,
+          "rating": 88,
+          "position": "LCM"
+        },
+        {
+          "id": 239085,
+          "name": "E. Haaland",
+          "number": 9,
+          "rating": 88,
+          "position": "ST"
+        },
+        {
+          "id": 239818,
+          "name": "Rúben Dias",
+          "number": 3,
+          "rating": 88,
+          "position": "RCB"
+        },
+        {
+          "id": 231866,
+          "name": "Rodri",
+          "number": 16,
+          "rating": 87,
+          "position": "CDM"
+        },
+        {
+          "id": 212218,
+          "name": "A. Laporte",
+          "number": 14,
+          "rating": 86,
+          "position": "LCB"
+        },
+        {
+          "id": 188377,
+          "name": "K. Walker",
+          "number": 2,
+          "rating": 85,
+          "position": "RB"
+        },
+        {
+          "id": 237692,
+          "name": "P. Foden",
+          "number": 47,
+          "rating": 85,
+          "position": "RW"
+        },
+        {
+          "id": 206517,
+          "name": "J. Grealish",
+          "number": 10,
+          "rating": 84,
+          "position": "LW"
+        }
+      ]
+    },
+    "Real Madrid CF": {
+      "total": 40,
+      "players": [
+        {
+          "id": 165153,
+          "name": "K. Benzema",
+          "number": 9,
+          "rating": 91,
+          "position": "CF"
+        },
+        {
+          "id": 200145,
+          "name": "Casemiro",
+          "number": 14,
+          "rating": 89,
+          "position": "CDM"
+        },
+        {
+          "id": 177003,
+          "name": "L. Modrić",
+          "number": 10,
+          "rating": 88,
+          "position": "RCM"
+        },
+        {
+          "id": 182521,
+          "name": "T. Kroos",
+          "number": 8,
+          "rating": 88,
+          "position": "LCM"
+        },
+        {
+          "id": 205452,
+          "name": "A. Rüdiger",
+          "number": 22,
+          "rating": 87,
+          "position": "RCB"
+        },
+        {
+          "id": 197445,
+          "name": "D. Alaba",
+          "number": 4,
+          "rating": 86,
+          "position": "LCB"
+        },
+        {
+          "id": 238794,
+          "name": "Vinícius Jr.",
+          "number": 20,
+          "rating": 86,
+          "position": "LW"
+        },
+        {
+          "id": 204963,
+          "name": "Carvajal",
+          "number": 2,
+          "rating": 84,
+          "position": "RB"
+        },
+        {
+          "id": 228618,
+          "name": "F. Mendy",
+          "number": 23,
+          "rating": 83,
+          "position": "LB"
+        },
+        {
+          "id": 243812,
+          "name": "Rodrygo",
+          "number": 21,
+          "rating": 81,
+          "position": "RW"
+        }
+      ]
+    },
+    "FC Barcelona": {
+      "total": 46,
+      "players": [
+        {
+          "id": 188545,
+          "name": "R. Lewandowski",
+          "number": 9,
+          "rating": 91,
+          "position": "ST"
+        },
+        {
+          "id": 228702,
+          "name": "F. de Jong",
+          "number": 21,
+          "rating": 87,
+          "position": "RCM"
+        },
+        {
+          "id": 189332,
+          "name": "Jordi Alba",
+          "number": 18,
+          "rating": 85,
+          "position": "LB"
+        },
+        {
+          "id": 189511,
+          "name": "Sergio Busquets",
+          "number": 5,
+          "rating": 85,
+          "position": "CDM"
+        },
+        {
+          "id": 202556,
+          "name": "M. Depay",
+          "number": 6,
+          "rating": 85,
+          "position": "LW"
+        },
+        {
+          "id": 251854,
+          "name": "Pedri",
+          "number": 8,
+          "rating": 85,
+          "position": "LCM"
+        },
+        {
+          "id": 241486,
+          "name": "J. Koundé",
+          "number": 25,
+          "rating": 84,
+          "position": "RCB"
+        },
+        {
+          "id": 152729,
+          "name": "Piqué",
+          "number": 3,
+          "rating": 83,
+          "position": "LCB"
+        },
+        {
+          "id": 231443,
+          "name": "O. Dembélé",
+          "number": 7,
+          "rating": 83,
+          "position": "RW"
+        },
+        {
+          "id": 253163,
+          "name": "R. Araujo",
+          "number": 4,
+          "rating": 83,
+          "position": "RB"
+        }
+      ]
+    },
+    "Manchester United": {
+      "total": 66,
+      "players": [
+        {
+          "id": 20801,
+          "name": "Cristiano Ronaldo",
+          "number": 7,
+          "rating": 90,
+          "position": "ST"
+        },
+        {
+          "id": 212198,
+          "name": "Bruno Fernandes",
+          "number": 8,
+          "rating": 86,
+          "position": "LCM"
+        },
+        {
+          "id": 201535,
+          "name": "R. Varane",
+          "number": 19,
+          "rating": 84,
+          "position": "LCB"
+        },
+        {
+          "id": 233049,
+          "name": "J. Sancho",
+          "number": 25,
+          "rating": 84,
+          "position": "LW"
+        },
+        {
+          "id": 203263,
+          "name": "H. Maguire",
+          "number": 5,
+          "rating": 81,
+          "position": "RCB"
+        },
+        {
+          "id": 205988,
+          "name": "L. Shaw",
+          "number": 23,
+          "rating": 80,
+          "position": "LB"
+        },
+        {
+          "id": 209297,
+          "name": "Fred",
+          "number": 17,
+          "rating": 80,
+          "position": "CDM"
+        },
+        {
+          "id": 237238,
+          "name": "S. McTominay",
+          "number": 39,
+          "rating": 80,
+          "position": "RCM"
+        },
+        {
+          "id": 234574,
+          "name": "Diogo Dalot",
+          "number": 20,
+          "rating": 78,
+          "position": "RB"
+        },
+        {
+          "id": 257470,
+          "name": "A. Elanga",
+          "number": 36,
+          "rating": 74,
+          "position": "RW"
+        }
+      ]
+    },
+    "Liverpool": {
+      "total": 36,
+      "players": [
+        {
+          "id": 203376,
+          "name": "V. van Dijk",
+          "number": 4,
+          "rating": 90,
+          "position": "LCB"
+        },
+        {
+          "id": 209331,
+          "name": "M. Salah",
+          "number": 11,
+          "rating": 90,
+          "position": "RW"
+        },
+        {
+          "id": 209499,
+          "name": "Fabinho",
+          "number": 3,
+          "rating": 87,
+          "position": "CDM"
+        },
+        {
+          "id": 216267,
+          "name": "A. Robertson",
+          "number": 26,
+          "rating": 87,
+          "position": "LB"
+        },
+        {
+          "id": 231281,
+          "name": "T. Alexander-Arnold",
+          "number": 66,
+          "rating": 87,
+          "position": "RB"
+        },
+        {
+          "id": 189509,
+          "name": "Thiago",
+          "number": 6,
+          "rating": 86,
+          "position": "LCM"
+        },
+        {
+          "id": 197061,
+          "name": "J. Matip",
+          "number": 32,
+          "rating": 84,
+          "position": "RCB"
+        },
+        {
+          "id": 241084,
+          "name": "L. Díaz",
+          "number": 23,
+          "rating": 84,
+          "position": "LW"
+        },
+        {
+          "id": 183711,
+          "name": "J. Henderson",
+          "number": 14,
+          "rating": 83,
+          "position": "RCM"
+        },
+        {
+          "id": 253072,
+          "name": "D. Núñez",
+          "number": 27,
+          "rating": 82,
+          "position": "ST"
+        }
+      ]
+    },
+    "Arsenal": {
+      "total": 47,
+      "players": [
+        {
+          "id": 209989,
+          "name": "T. Partey",
+          "number": 5,
+          "rating": 84,
+          "position": "RCM"
+        },
+        {
+          "id": 222665,
+          "name": "M. Ødegaard",
+          "number": 8,
+          "rating": 84,
+          "position": "CAM"
+        },
+        {
+          "id": 230666,
+          "name": "Gabriel Jesus",
+          "number": 9,
+          "rating": 83,
+          "position": "ST"
+        },
+        {
+          "id": 246669,
+          "name": "B. Saka",
+          "number": 7,
+          "rating": 82,
+          "position": "RM"
+        },
+        {
+          "id": 232580,
+          "name": "Gabriel",
+          "number": 6,
+          "rating": 81,
+          "position": "LCB"
+        },
+        {
+          "id": 243715,
+          "name": "W. Saliba",
+          "number": 12,
+          "rating": 80,
+          "position": "RCB"
+        },
+        {
+          "id": 199503,
+          "name": "G. Xhaka",
+          "number": 34,
+          "rating": 79,
+          "position": "LCM"
+        },
+        {
+          "id": 227813,
+          "name": "O. Zinchenko",
+          "number": 35,
+          "rating": 79,
+          "position": "LB"
+        },
+        {
+          "id": 231936,
+          "name": "B. White",
+          "number": 4,
+          "rating": 79,
+          "position": "RB"
+        },
+        {
+          "id": 251566,
+          "name": "Gabriel Martinelli",
+          "number": 11,
+          "rating": 78,
+          "position": "LM"
+        }
+      ]
+    },
+    "FC Bayern München": {
+      "total": 33,
+      "players": [
+        {
+          "id": 208722,
+          "name": "S. Mané",
+          "number": 17,
+          "rating": 89,
+          "position": "ST"
+        },
+        {
+          "id": 212622,
+          "name": "J. Kimmich",
+          "number": 6,
+          "rating": 89,
+          "position": "RDM"
+        },
+        {
+          "id": 189596,
+          "name": "T. Müller",
+          "number": 25,
+          "rating": 87,
+          "position": "CAM"
+        },
+        {
+          "id": 213345,
+          "name": "K. Coman",
+          "number": 11,
+          "rating": 86,
+          "position": "LM"
+        },
+        {
+          "id": 206113,
+          "name": "S. Gnabry",
+          "number": 7,
+          "rating": 85,
+          "position": "RM"
+        },
+        {
+          "id": 235243,
+          "name": "M. de Ligt",
+          "number": 4,
+          "rating": 85,
+          "position": "RCB"
+        },
+        {
+          "id": 220814,
+          "name": "L. Hernández",
+          "number": 21,
+          "rating": 84,
+          "position": "LCB"
+        },
+        {
+          "id": 234396,
+          "name": "A. Davies",
+          "number": 19,
+          "rating": 84,
+          "position": "LB"
+        },
+        {
+          "id": 236401,
+          "name": "N. Mazraoui",
+          "number": 40,
+          "rating": 82,
+          "position": "RB"
+        },
+        {
+          "id": 256790,
+          "name": "J. Musiala",
+          "number": 42,
+          "rating": 81,
+          "position": "LDM"
+        }
+      ]
+    },
+    "Juventus": {
+      "total": 32,
+      "players": [
+        {
+          "id": 183898,
+          "name": "Á. Di María",
+          "number": 22,
+          "rating": 84,
+          "position": "RW"
+        },
+        {
+          "id": 184344,
+          "name": "L. Bonucci",
+          "number": 19,
+          "rating": 84,
+          "position": "RCB"
+        },
+        {
+          "id": 246430,
+          "name": "D. Vlahović",
+          "number": 9,
+          "rating": 84,
+          "position": "ST"
+        },
+        {
+          "id": 193082,
+          "name": "J. Cuadrado",
+          "number": 11,
+          "rating": 83,
+          "position": "RB"
+        },
+        {
+          "id": 239580,
+          "name": "Bremer",
+          "number": 3,
+          "rating": 83,
+          "position": "LCB"
+        },
+        {
+          "id": 222077,
+          "name": "M. Locatelli",
+          "number": 27,
+          "rating": 82,
+          "position": "CDM"
+        },
+        {
+          "id": 229261,
+          "name": "D. Zakaria",
+          "number": 28,
+          "rating": 81,
+          "position": "RCM"
+        },
+        {
+          "id": 191043,
+          "name": "Alex Sandro",
+          "number": 12,
+          "rating": 80,
+          "position": "LB"
+        },
+        {
+          "id": 238744,
+          "name": "W. McKennie",
+          "number": 14,
+          "rating": 80,
+          "position": "LCM"
+        },
+        {
+          "id": 236610,
+          "name": "M. Kean",
+          "number": 18,
+          "rating": 78,
+          "position": "LW"
+        }
+      ]
+    }
+  }
+}
